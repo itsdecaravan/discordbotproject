@@ -1,0 +1,6 @@
+node_modules/
+.env
+data/config.json
+data/levels.json
+data/tickets.json
+data/warnings.json
